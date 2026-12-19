@@ -54,3 +54,11 @@ macOS backends use CFFI and are not tied to one implementation.
 - There is no config file. Use `CL_KEYRING_BACKEND` to pick a backend.
 - Secret Service: the default collection must already exist.
 - Only the session bus is used. Abstract unix sockets are not supported.
+
+## License
+
+cl-keyring is released under the GNU General Public License v3.0.
+See `LICENSE`.
+
+If you wish to build proprietary software with this library, contact
+me to purchase a license at `jefry.reyes+license` (at) `gmail` (dot) `com`.
