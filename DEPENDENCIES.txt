@@ -1,0 +1,17 @@
+# Native libraries reached through CFFI
+# Format: name | version | symbols used | backend
+#
+# Nothing is listed for Linux: the D-Bus client (Secret Service,
+# KWallet) is written in Lisp and talks to the session bus socket.
+
+Advapi32.dll | Windows XP or later | CredReadW, CredWriteW, CredDeleteW, CredFree | windows
+Kernel32.dll | Windows XP or later | GetLastError | windows
+CoreFoundation.framework | macOS 10.6 or later | CFStringCreateWithBytes, CFDataCreate, CFDataGetLength, CFDataGetBytePtr, CFDictionaryCreate, CFRelease | macos
+Security.framework | macOS 10.6 or later | SecItemAdd, SecItemCopyMatching, SecItemDelete | macos
+
+# Lisp libraries
+# Format: name | version | needed on
+
+cffi | 0.24.1 or later (checked with Quicklisp cffi-20260101-git) | Windows and macOS only
+sb-bsd-sockets | SBCL contrib, same version as SBCL (checked with 2.5.2) | Linux and other unix, SBCL only
+uiop | 3.3.7 or later (ships with ASDF) | everywhere
